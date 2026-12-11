@@ -1,0 +1,16 @@
+{
+  "version": "1.0.2",
+  "workerVersion": "1.0.1",
+  "assets": {
+    "wepy-push.js": {
+      "sha256": "RPCx+zauRq42ljYL1QMMVNGXsAIMrolCEF9V/foYysM=",
+      "sha384": "EIDfKFXR9OYpBF0C4uSRbVblrhaj3xORH4+rte8eiKRcUNdAZY2f0VTCPanD992i",
+      "integrity": "sha384-EIDfKFXR9OYpBF0C4uSRbVblrhaj3xORH4+rte8eiKRcUNdAZY2f0VTCPanD992i"
+    },
+    "wepy-push-sw.js": {
+      "sha256": "Ffc1Mzq/0ES7Ax+2aXCz2n9F7NmxX/vmtCsBpMxB9ws=",
+      "sha384": "ACFg/5uEHemdNzR77hw5Ol1ulBiqDREFx7iCD4JKD5aKe6vplDUZ/TrSaXYCUiXz",
+      "integrity": "sha384-ACFg/5uEHemdNzR77hw5Ol1ulBiqDREFx7iCD4JKD5aKe6vplDUZ/TrSaXYCUiXz"
+    }
+  }
+}

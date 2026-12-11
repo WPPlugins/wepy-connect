@@ -1,0 +1,283 @@
+/* Wepy WordPress administration. GPL-2.0-or-later. */
+.wepy-admin {
+  max-width: 960px;
+}
+.wepy-admin [hidden] {
+  display: none !important;
+}
+.wepy-header {
+  margin: 28px 0 24px;
+}
+.wepy-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.wepy-brand img {
+  display: block;
+  flex: none;
+  object-fit: contain;
+}
+.wepy-brand h1 {
+  font-size: 30px;
+  line-height: 1.2;
+  padding: 0;
+  font-weight: 600;
+}
+.wepy-admin .wepy-intro {
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 14px 0 0;
+  color: #50575e;
+}
+.wepy-card {
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-radius: 10px;
+  padding: 24px;
+  margin: 20px 0;
+}
+.wepy-card p {
+  line-height: 1.6;
+}
+.wepy-card > h2:first-child {
+  margin-top: 0;
+}
+.wepy-card-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-bottom: 14px;
+}
+.wepy-card-heading h2 {
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 0;
+}
+.wepy-status-badge,
+.wepy-optional {
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 4px 9px;
+  border-radius: 20px;
+  background: #f0f0f1;
+  color: #50575e;
+}
+.wepy-status-badge.is-connected {
+  background: #e8f4eb;
+  color: #165a2b;
+}
+.wepy-workspace-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 4px;
+  overflow-wrap: anywhere;
+}
+.wepy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+.wepy-connection-card .wepy-actions {
+  margin-bottom: 4px;
+}
+.wepy-field {
+  margin: 22px 0;
+  min-width: 0;
+}
+.wepy-field > label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.wepy-field > label:has(input[type="checkbox"]) {
+  font-weight: 400;
+  line-height: 1.6;
+}
+.wepy-fields-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 220px);
+  gap: 24px;
+}
+.wepy-picker-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.wepy-picker-row select {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  max-width: 600px;
+}
+.wepy-admin input.regular-text {
+  width: 100%;
+  max-width: 520px;
+}
+.wepy-admin #wepy-form_height {
+  max-width: 170px;
+}
+.wepy-admin select,
+.wepy-admin input[type="text"],
+.wepy-admin input[type="search"],
+.wepy-admin input[type="number"],
+.wepy-admin input[type="password"] {
+  min-height: 36px;
+}
+.wepy-admin .description {
+  color: #646970;
+  max-width: 730px;
+}
+.wepy-admin fieldset {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  margin: 0;
+}
+.wepy-shortcode-note {
+  background: #f6f7f7;
+  border-radius: 7px;
+  padding: 4px 16px 12px;
+  margin-top: 20px;
+}
+.wepy-copy-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.wepy-copy-row code,
+.wepy-installation code {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.wepy-details {
+  margin-top: 22px;
+}
+.wepy-details > summary {
+  font-weight: 600;
+  line-height: 1.6;
+  cursor: pointer;
+  padding: 4px 0;
+}
+.wepy-details > summary:focus-visible {
+  outline: 2px solid #2271b1;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+.wepy-installation > div {
+  margin: 18px 0;
+}
+.wepy-installation dt {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.wepy-installation dd {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.wepy-installation button {
+  flex: none;
+}
+.wepy-inline-notice {
+  padding: 10px 14px;
+  border-left: 3px solid #dba617;
+  background: #fcf9e8;
+}
+#wepy-setup-status {
+  min-height: 24px;
+}
+#wepy-connection-status:empty {
+  display: none;
+}
+.wepy-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 24px 0 32px;
+}
+#wepy-disconnect-dialog {
+  max-width: 480px;
+  width: calc(100% - 64px);
+  border: 1px solid #dcdcde;
+  border-radius: 10px;
+  padding: 24px;
+  color: #1d2327;
+  background: #fff;
+}
+#wepy-disconnect-dialog::backdrop {
+  background: #0008;
+}
+#wepy-disconnect-dialog p {
+  line-height: 1.6;
+}
+#wepy-disconnect-dialog h2 {
+  margin-top: 0;
+}
+@media (max-width: 680px) {
+  .wepy-card {
+    padding: 18px;
+  }
+  .wepy-fields-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .wepy-picker-row {
+    flex-wrap: wrap;
+  }
+  .wepy-picker-row select {
+    flex-basis: 100%;
+  }
+  .wepy-installation dd {
+    align-items: flex-start;
+  }
+  .wepy-admin input[type="text"],
+  .wepy-admin input[type="password"],
+  .wepy-admin input[type="search"],
+  .wepy-admin input[type="number"],
+  .wepy-admin select {
+    font-size: 16px;
+    min-height: 44px;
+  }
+  .wepy-admin .button {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: normal;
+  }
+  .wepy-admin summary {
+    padding: 10px 0;
+  }
+}
+/* Wepy actions use the app's neutral charcoal treatment; WordPress chrome stays native. */
+.wepy-admin .button-primary {
+  background: linear-gradient(#343434, #252525);
+  border-color: #242424;
+  color: #fff;
+  text-shadow: none;
+  box-shadow: 0 1px 2px #0002;
+}
+.wepy-admin .button-primary:hover {
+  background: linear-gradient(#454545, #303030);
+  border-color: #242424;
+  color: #fff;
+}
+.wepy-admin .button-primary:focus-visible {
+  outline: 2px solid #a80e28;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 1px #fff;
+}
+.wepy-admin .button-primary:disabled {
+  background: #e2e4e7 !important;
+  border-color: #c3c4c7 !important;
+  color: #646970 !important;
+  box-shadow: none;
+}
